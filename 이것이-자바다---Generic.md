@@ -136,4 +136,6 @@
    public class ChildProduct<T,M> extends Project<T> {...}
    public class EtcProduct<T,M,C> extends ChildProduct<T,M> {...}
    ```
-   * 이렇게 늘려갈 수도 있겠지만, 애초에 설계시 이런 식으로 확장해 나가는 방식을 고수하진 않을 것 같다.     
+   * 이렇게 늘려갈 수도 있겠지만, 애초에 설계시 이런 식으로 확장해 나가는 방식을 고수하진 않을 것 같다.
+* 타입 파라미터와 제네릭 와일드 카드의 차이점은 무엇인가?
+   * https://stackoverflow.com/questions/18176594/when-to-use-generic-methods-and-when-to-use-wild-card     
