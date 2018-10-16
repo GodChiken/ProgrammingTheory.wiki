@@ -1,7 +1,0 @@
-# 자바이론 정리
-> 자바의 기본이론 정리 및 기타 서적학습 내용 기재
-
-## 이것이 자바다
-* Generic
-## Effective Java
-## Java8 In Action
