@@ -1,6 +1,6 @@
 # 상속(Inheritance)
 > 각 관련 개념의 예제는 다음의 경로에서 확인이 가능하다   
-> [관련 예제 패키지](https://github.com/GodChiken/JavaTheory/tree/master/src/main/java/com/kbh/desk/theory/basic/inheritance)
+> [관련 예제 패키지](https://github.com/GodChiken/JavaTheory/tree/master/src/main/java/com/kbh/desk/theory/basic/polymorphism/inheritance)
 
 
 ***
