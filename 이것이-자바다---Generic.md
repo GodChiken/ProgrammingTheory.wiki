@@ -138,4 +138,7 @@
    ```
    * 이렇게 늘려갈 수도 있겠지만, 애초에 설계시 이런 식으로 확장해 나가는 방식을 고수하진 않을 것 같다.
 * 타입 파라미터와 제네릭 와일드 카드의 차이점은 무엇인가?
-   * https://stackoverflow.com/questions/18176594/when-to-use-generic-methods-and-when-to-use-wild-card     
+   * 와일드 카드와 다르게 타입 파라미터는 super 키워드를 활용하여 제한할 수 없다.
+   * 타입 파라미터는 Multiple Bounding 이 가능하지만 와일드 카드는 불가하다.   
+   * ![차이점에 대한 소스코드](https://github.com/GodChiken/JavaTheory/blob/master/src/main/resources/typeParameterAndMultipleBound.png)
+   * https://stackoverflow.com/questions/18176594/when-to-use-generic-methods-and-when-to-use-wild-card
