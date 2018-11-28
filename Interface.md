@@ -75,9 +75,13 @@
             }
             ```
         * 각각의 요소가 컴파일시 자동으로 키워드가 붙는 이유는 다음 링크에 있다.
+            * 키워드를 제거하지 않는 경우 다음과 같은 경고 메세지가 출력된다.   
+![인터페이스에 키워드를 붙이는 경우](https://github.com/GodChiken/JavaTheory/blob/master/src/main/resources/interfaceWarnning.png)
             * [왜 public과 public final 키워드를 제거하는게 맞나요?](https://stackoverflow.com/questions/17011374/are-public-and-public-final-redundant-for-interface-methods)
-        * 
-        * 컴파일 결과 그림 추가
+            * 인터페이스의 컴파일 결과물   
+![인터페이스의 컴파일 결과물](https://github.com/GodChiken/JavaTheory/blob/master/src/main/resources/interfaceJavapResult.png)
+            * 해당 인터페이스에는 각 요소마다 키워드를 제외하고 컴파일 했지만, 기본적으로 붙는다는 것을 학습했다.
+        
 * 인터페이스 구현
     * 구현 클래스는 인터페이스를 구현하는 역활을 하는 클래스를 지칭한다.
     * 다음과 같은 형태를 지닌다.
