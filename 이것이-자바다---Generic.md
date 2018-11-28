@@ -142,3 +142,5 @@
    * 타입 파라미터는 Multiple Bounding 이 가능하지만 와일드 카드는 불가하다.   
    * ![차이점에 대한 소스코드](https://github.com/GodChiken/JavaTheory/blob/master/src/main/resources/typeParameterAndMultipleBound.png)
    * https://stackoverflow.com/questions/18176594/when-to-use-generic-methods-and-when-to-use-wild-card
+   * 제네릭에 관하여 최고로 정리가 잘된(?) 것 같은 곳도 링크
+   * https://www.tutorialspoint.com/java_generics/java_generics_multiple_bounds.htm
