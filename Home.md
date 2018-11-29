@@ -2,7 +2,7 @@
 > 자바의 기본이론 정리 및 기타 서적학습 내용 기재
 
 ## 이것이 자바다
-* [Generic](https://github.com/GodChiken/JavaTheory/wiki/%EC%9D%B4%EA%B2%83%EC%9D%B4-%EC%9E%90%EB%B0%94%EB%8B%A4---Generic)
+* [Generic](https://github.com/GodChiken/JavaTheory/wiki/%EC%A0%9C%EB%84%A4%EB%A6%AD(Generic))
 * [Inheritance](https://github.com/GodChiken/JavaTheory/wiki/%EC%83%81%EC%86%8D(Inheritance))
 * [Interface](https://github.com/GodChiken/JavaTheory/wiki/%EC%9D%B8%ED%84%B0%ED%8E%98%EC%9D%B4%EC%8A%A4(Interface))
 ## 함수형 프로그래밍 강의
