@@ -21,6 +21,7 @@
 * AOP
 	* Aspected Oriented Programming 
 	* 비슷한 기술로 BCI 와 같은 바이트 코드 조작기술과 프록시 패턴을 쓸 수 있지만, 스프링 AOP 는 일종의 프록시 패턴을 사용하여 적용한다.
+	* @Aspect는 프록시패턴 @AspectJ 는 BCI 과 같은 기술을 활용한다.
 	* 특정 요소에 공통적인 요소를 적용해야 할 부분과 그 시점을 지정하여 일괄적인 코드를 적용 가능하다.
 	* 본 강좌에서는 custom annotation 활용하여 설명을 했다.
 		* @interface 로 선언하여 custom annotation을 활용 할 수 있다. 	
